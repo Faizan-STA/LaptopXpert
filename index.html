@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Laptop Xpert - Satna's Trusted Laptop Sales & Repair Experts. Professional laptop repair, new & used laptops, accessories, and software services in Satna, MP.">
+    <meta name="keywords" content="laptop repair Satna, laptop store Satna, used laptop Satna, computer repair Satna, Laptop Xpert">
+    <title>Laptop Xpert | Satna's Trusted Laptop Sales & Repair Experts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://code.iconify.design/3/3.1.0/iconify.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans bg-dark-950 text-white antialiased">
+
+    <!-- Loading Screen -->
+    <div class="loader-screen" id="loader">
+        <div class="text-center">
+            <div class="loader-ring mx-auto mb-4"></div>
+            <p class="text-brand-400 text-sm font-medium tracking-widest uppercase">Laptop Xpert</p>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast fixed top-24 right-4 z-[100] bg-dark-800 border border-brand-500/30 rounded-xl px-5 py-3 shadow-2xl flex items-center gap-3 max-w-sm">
+        <span class="iconify text-green-400 text-xl flex-shrink-0" data-icon="mdi:check-circle"></span>
+        <p id="toastMsg" class="text-sm text-dark-200"></p>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2 group">
+                    <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-lg shadow-brand-500/30 group-hover:shadow-brand-500/50 transition-shadow">
+                        <span class="iconify text-white text-lg" data-icon="mdi:laptop"></span>
+                    </div>
+                    <div>
+                        <span class="text-lg font-bold text-white tracking-tight">Laptop <span class="gradient-text">Xpert</span></span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden lg:flex items-center gap-1">
+                    <a href="#about" class="px-4 py-2 text-sm text-dark-300 hover:text-white rounded-lg hover:bg-white/5 transition-all">About</a>
+                    <a href="#services" class="px-4 py-2 text-sm text-dark-300 hover:text-white rounded-lg hover:bg-white/5 transition-all">Services</a>
+                    <a href="#laptops" class="px-4 py-2 text-sm text-dark-300 hover:text-white rounded-lg hover:bg-white/5 transition-all">Laptops</a>
+                    <a href="#reviews" class="px-4 py-2 text-sm text-dark-300 hover:text-white rounded-lg hover:bg-white/5 transition-all">Reviews</a>
+                    <a href="#process" class="px-4 py-2 text-sm text-dark-300 hover:text-white rounded-lg hover:bg-white/5 transition-all">Process</a>
+                    <a href="#contact" class="ml-3 px-5 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-brand-600 to-brand-500 rounded-xl hover:from-brand-500 hover:to-brand-400 transition-all shadow-lg shadow-brand-500/25 hover:shadow-brand-500/40">
+                        Contact Us
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menuBtn" class="lg:hidden w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all" aria-label="Toggle menu">
+                    <span class="iconify text-xl text-white" data-icon="mdi:menu" id="menuIcon"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="lg:hidden hidden bg-dark-900/98 backdrop-blur-xl border-t border-white/5">
+            <div class="px-4 py-4 space-y-1">
+                <a href="#about" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">About</a>
+                <a href="#services" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">Services</a>
+                <a href="#laptops" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">Laptops</a>
+                <a href="#reviews" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">Reviews</a>
+                <a href="#process" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">Process</a>
+                <a href="#contact" class="mobile-link block px-4 py-3 text-dark-300 hover:text-white hover:bg-white/5 rounded-xl transition-all">Contact</a>
+                <div class="pt-3 flex gap-2">
+                    <a href="https://wa.me/919XXXXXXXXX?text=Hi%20Laptop%20Xpert%2C%20I%20need%20help%20with%20my%20laptop" class="flex-1 text-center px-4 py-3 bg-green-600 text-white text-sm font-semibold rounded-xl hover:bg-green-500 transition-all">
+                        <span class="iconify inline-block mr-1 -mt-0.5" data-icon="mdi:whatsapp"></span> WhatsApp
+                    </a>
+                    <a href="tel:+919XXXXXXXXX" class="flex-1 text-center px-4 py-3 bg-brand-600 text-white text-sm font-semibold rounded-xl hover:bg-brand-500 transition-all">
+                        <span class="iconify inline-block mr-1 -mt-0.5" data-icon="mdi:phone"></span> Call Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="hero" class="relative min-h-screen flex items-center overflow-hidden bg-dark-950 hero-bg-pattern">
+        <!-- Background Effects -->
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-brand-500/10 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-brand-600/5 rounded-full blur-3xl"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-brand-500/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 pt-24 pb-16 w-full">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-8 items-center">
+                <!-- Left Content -->
+                <div class="order-2 lg:order-1 text-center lg:text-left">
+                    <div class="hero-title">
+                        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                            <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                            <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Open Now • Satna, M.P.</span>
+                        </div>
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-extrabold leading-[1.05] tracking-tight text-white">
+                            Satna's Trusted<br>
+                            <span class="gradient-text">Laptop Sales</span> &<br>
+                            <span class="gradient-text">Repair</span> Experts
+                        </h1>
+                    </div>
+
+                    <p class="hero-subtitle mt-6 text-lg sm:text-xl text-dark-400 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Professional laptop solutions under one roof — sales, repair, accessories & expert service you can trust.
+                    </p>
+
+                    <!-- Rating -->
+                    <div class="hero-rating mt-8 flex items-center gap-4 justify-center lg:justify-start">
+                        <div class="flex items-center gap-2 px-4 py-2.5 rounded-2xl glass">
+                            <div class="flex gap-0.5">
+                                <span class="iconify text-yellow-400 text-lg" data-icon="mdi:star"></span>
+                                <span class="iconify text-yellow-400 text-lg" data-icon="mdi:star"></span>
+                                <span class="iconify text-yellow-400 text-lg" data-icon="mdi:star"></span>
+                                <span class="iconify text-yellow-400 text-lg" data-icon="mdi:star"></span>
+                                <span class="iconify text-yellow-400 text-lg" data-icon="mdi:star"></span>
+                            </div>
+                            <span class="text-white font-bold text-lg">5.0</span>
+                            <span class="text-dark-400 text-sm">• 38+ Reviews</span>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="hero-buttons mt-8 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start">
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%20Laptop%20Xpert%2C%20I%20want%20to%20book%20a%20laptop%20repair" class="group inline-flex items-center justify-center gap-2 px-7 py-4 bg-green-600 hover:bg-green-500 text-white font-semibold rounded-2xl transition-all shadow-lg shadow-green-600/25 hover:shadow-green-500/40 hover:-translate-y-0.5">
+                            <span class="iconify text-xl" data-icon="mdi:whatsapp"></span>
+                            Book Repair on WhatsApp
+                            <span class="iconify text-sm group-hover:translate-x-1 transition-transform" data-icon="mdi:arrow-right"></span>
+                        </a>
+                        <a href="tel:+919XXXXXXXXX" class="group inline-flex items-center justify-center gap-2 px-7 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-2xl border border-white/10 hover:border-white/20 transition-all hover:-translate-y-0.5">
+                            <span class="iconify text-xl text-brand-400" data-icon="mdi:phone"></span>
+                            Call Now
+                        </a>
+                    </div>
+
+                    <!-- Features -->
+                    <div class="hero-features mt-10 grid grid-cols-2 sm:grid-cols-4 gap-3">
+                        <div class="flex flex-col items-center gap-2 p-3 rounded-xl glass text-center">
+                            <span class="iconify text-2xl text-brand-400" data-icon="mdi:lightning-bolt"></span>
+                            <span class="text-xs font-medium text-dark-300">Fast Service</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 p-3 rounded-xl glass text-center">
+                            <span class="iconify text-2xl text-brand-400" data-icon="mdi:shield-check"></span>
+                            <span class="text-xs font-medium text-dark-300">Genuine Parts</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 p-3 rounded-xl glass text-center">
+                            <span class="iconify text-2xl text-brand-400" data-icon="mdi:currency-inr"></span>
+                            <span class="text-xs font-medium text-dark-300">Affordable</span>
+                        </div>
+                        <div class="flex flex-col items-center gap-2 p-3 rounded-xl glass text-center">
+                            <span class="iconify text-2xl text-brand-400" data-icon="mdi:account-tie"></span>
+                            <span class="text-xs font-medium text-dark-300">Expert Techs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Image -->
+                <div class="hero-image order-1 lg:order-2 relative flex justify-center">
+                    <div class="relative">
+                        <!-- Glow behind image -->
+                        <div class="absolute inset-0 bg-brand-500/20 rounded-3xl blur-3xl scale-95"></div>
+                        <!-- Main image -->
+                        <div class="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-brand-500/10" style="animation: float 6s ease-in-out infinite;">
+                            <img src="https://picsum.photos/seed/laptopxpert-hero/600/450.jpg" alt="Professional laptop repair service" class="w-full max-w-md lg:max-w-lg object-cover aspect-[4/3]">
+                            <div class="absolute inset-0 bg-gradient-to-t from-dark-950/60 via-transparent to-transparent"></div>
+                            <!-- Floating badge -->
+                            <div class="absolute bottom-4 left-4 right-4 glass rounded-2xl p-4 flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-green-500/20 flex items-center justify-center flex-shrink-0">
+                                    <span class="iconify text-green-400 text-2xl" data-icon="mdi:check-decagram"></span>
+                                </div>
+                                <div>
+                                    <p class="text-white font-semibold text-sm">Google Verified Store</p>
+                                    <p class="text-dark-300 text-xs">Trusted by 500+ customers</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Floating card top-right -->
+                        <div class="absolute -top-4 -right-4 glass rounded-2xl p-3 hidden sm:flex items-center gap-2 shadow-xl" style="animation: float 5s ease-in-out 1s infinite;">
+                            <div class="w-8 h-8 rounded-lg bg-yellow-500/20 flex items-center justify-center">
+                                <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                            </div>
+                            <div>
+                                <p class="text-white font-bold text-sm">5.0</p>
+                                <p class="text-dark-400 text-[10px]">Google Rating</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50 animate-bounce">
+            <span class="text-xs text-dark-400 tracking-widest uppercase">Scroll</span>
+            <span class="iconify text-dark-400" data-icon="mdi:chevron-down"></span>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section id="about" class="relative py-20 sm:py-28 bg-dark-900 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <!-- Left - Image / Visual -->
+                <div class="animate-on-scroll from-left">
+                    <div class="relative">
+                        <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl">
+                            <img src="https://picsum.photos/seed/laptopxpert-about/600/500.jpg" alt="Laptop Xpert store interior" class="w-full object-cover aspect-[6/5]">
+                        </div>
+                        <!-- Stats overlay card -->
+                        <div class="absolute -bottom-6 -right-4 sm:-right-6 bg-dark-800 border border-white/10 rounded-2xl p-5 shadow-2xl">
+                            <div class="flex items-center gap-4">
+                                <div class="w-14 h-14 rounded-xl bg-brand-500/20 flex items-center justify-center">
+                                    <span class="iconify text-brand-400 text-3xl" data-icon="mdi:trophy-award"></span>
+                                </div>
+                                <div>
+                                    <p class="text-2xl font-bold text-white counter" data-target="500">0</p>
+                                    <p class="text-dark-400 text-sm">Happy Customers</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right - Content -->
+                <div class="animate-on-scroll from-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                        <span class="iconify text-brand-400 text-sm" data-icon="mdi:information"></span>
+                        <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">About Us</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-white leading-tight">
+                        Your Trusted Laptop<br>
+                        <span class="gradient-text">Partner in Satna</span>
+                    </h2>
+                    <p class="mt-6 text-dark-400 text-base leading-relaxed">
+                        Laptop Xpert provides reliable laptop repair, laptop sales, accessories, and customer-focused computer solutions in Satna. We focus on transparent service, reasonable pricing, and customer satisfaction.
+                    </p>
+                    <p class="mt-4 text-dark-400 text-base leading-relaxed">
+                        Whether you need a quick fix, a brand-new laptop, or professional software support — our expert technicians are here to help with honest diagnosis and quality workmanship.
+                    </p>
+
+                    <!-- Stats Grid -->
+                    <div class="mt-8 grid grid-cols-3 gap-4">
+                        <div class="text-center p-4 rounded-2xl bg-dark-800/50 border border-white/5">
+                            <p class="text-2xl sm:text-3xl font-bold text-white counter" data-target="5">0</p>
+                            <p class="text-xs sm:text-sm text-dark-400 mt-1">Years Experience</p>
+                        </div>
+                        <div class="text-center p-4 rounded-2xl bg-dark-800/50 border border-white/5">
+                            <p class="text-2xl sm:text-3xl font-bold text-white counter" data-target="1200">0</p>
+                            <p class="text-xs sm:text-sm text-dark-400 mt-1">Devices Repaired</p>
+                        </div>
+                        <div class="text-center p-4 rounded-2xl bg-dark-800/50 border border-white/5">
+                            <p class="text-2xl sm:text-3xl font-bold text-white">98<span class="text-brand-400">%</span></p>
+                            <p class="text-xs sm:text-sm text-dark-400 mt-1">Satisfaction Rate</p>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="inline-flex items-center gap-2 mt-8 px-6 py-3 bg-brand-600 hover:bg-brand-500 text-white font-semibold rounded-xl transition-all shadow-lg shadow-brand-600/25 hover:shadow-brand-500/40 hover:-translate-y-0.5">
+                        Get in Touch
+                        <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SERVICES SECTION ========== -->
+    <section id="services" class="relative py-20 sm:py-28 bg-dark-950 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none hero-bg-pattern opacity-50"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:cog"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Our Services</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Complete Laptop <span class="gradient-text">Solutions</span>
+                </h2>
+                <p class="mt-4 text-dark-400 text-base">From repairs to new purchases — everything your laptop needs, under one roof.</p>
+            </div>
+
+            <!-- Service Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Repair -->
+                <div class="service-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6 hover:border-brand-500/30 cursor-pointer" style="transition-delay: 0.1s">
+                    <div class="service-icon w-14 h-14 rounded-2xl bg-brand-500/10 flex items-center justify-center mb-5 transition-all duration-300">
+                        <span class="iconify text-brand-400 text-2xl transition-colors" data-icon="mdi:wrench"></span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Laptop Repair</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Display replacement</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Keyboard replacement</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Charging issues</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Motherboard repair</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Heating problems</li>
+                    </ul>
+                    <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20need%20laptop%20repair%20service" class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors">
+                        Book Now <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Sales -->
+                <div class="service-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6 hover:border-brand-500/30 cursor-pointer" style="transition-delay: 0.2s">
+                    <div class="service-icon w-14 h-14 rounded-2xl bg-brand-500/10 flex items-center justify-center mb-5 transition-all duration-300">
+                        <span class="iconify text-brand-400 text-2xl transition-colors" data-icon="mdi:laptop"></span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Laptop Sales</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>New laptops</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Used laptops</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Budget laptops</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Student laptops</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Business laptops</li>
+                    </ul>
+                    <a href="#laptops" class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors">
+                        View All <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Software -->
+                <div class="service-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6 hover:border-brand-500/30 cursor-pointer" style="transition-delay: 0.3s">
+                    <div class="service-icon w-14 h-14 rounded-2xl bg-brand-500/10 flex items-center justify-center mb-5 transition-all duration-300">
+                        <span class="iconify text-brand-400 text-2xl transition-colors" data-icon="mdi:application-cog"></span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Software Services</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Windows installation</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Software setup</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Data backup</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Virus removal</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>OS optimization</li>
+                    </ul>
+                    <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20need%20software%20service" class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors">
+                        Book Now <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </a>
+                </div>
+
+                <!-- Accessories -->
+                <div class="service-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6 hover:border-brand-500/30 cursor-pointer" style="transition-delay: 0.4s">
+                    <div class="service-icon w-14 h-14 rounded-2xl bg-brand-500/10 flex items-center justify-center mb-5 transition-all duration-300">
+                        <span class="iconify text-brand-400 text-2xl transition-colors" data-icon="mdi:keyboard"></span>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">Accessories</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Chargers & adapters</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Keyboards & mice</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Laptop bags</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Storage upgrades</li>
+                        <li class="flex items-center gap-2 text-sm text-dark-400"><span class="iconify text-brand-400 text-xs flex-shrink-0" data-icon="mdi:check-circle"></span>Screen guards</li>
+                    </ul>
+                    <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20need%20laptop%20accessories" class="inline-flex items-center gap-1 mt-5 text-sm font-semibold text-brand-400 hover:text-brand-300 transition-colors">
+                        Enquire <span class="iconify" data-icon="mdi:arrow-right"></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PRODUCT CATALOGUE ========== -->
+    <section id="laptops" class="relative py-20 sm:py-28 bg-dark-900 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-500/5 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-10 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:laptop"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Laptop Collection</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Explore Our <span class="gradient-text">Laptops</span>
+                </h2>
+                <p class="mt-4 text-dark-400 text-base">New and refurbished laptops for every budget and requirement.</p>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex flex-wrap justify-center gap-2 mb-10 animate-on-scroll">
+                <button class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/5 text-dark-300 border border-white/10" data-filter="all">All Laptops</button>
+                <button class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/5 text-dark-300 border border-white/10" data-filter="student">Student</button>
+                <button class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/5 text-dark-300 border border-white/10" data-filter="gaming">Gaming</button>
+                <button class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/5 text-dark-300 border border-white/10" data-filter="office">Office</button>
+                <button class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold bg-white/5 text-dark-300 border border-white/10" data-filter="budget">Budget</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="student office">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-hp240/400/300.jpg" alt="HP 240 G9" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-brand-600 text-white text-xs font-bold rounded-lg">New</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">HP 240 G9</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>Intel i5 12th Gen</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>14" FHD Display</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20HP%20240%20G9" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="gaming">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-asus-tuf/400/300.jpg" alt="ASUS TUF Gaming" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-red-500 text-white text-xs font-bold rounded-lg">Gaming</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">ASUS TUF Gaming F15</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>Intel i5 11th Gen</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>15.6" 144Hz</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20ASUS%20TUF%20Gaming" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="student budget">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-lenovo-v14/400/300.jpg" alt="Lenovo V14" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-green-500 text-white text-xs font-bold rounded-lg">Budget</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">Lenovo V14</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>AMD Ryzen 3</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>4GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>256GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>14" HD Display</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20Lenovo%20V14" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="office">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-dell-vostro/400/300.jpg" alt="Dell Vostro" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-purple-500 text-white text-xs font-bold rounded-lg">Office</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">Dell Vostro 3420</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>Intel i3 12th Gen</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>14" FHD Display</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20Dell%20Vostro%203420" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="gaming">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-acer-nitro/400/300.jpg" alt="Acer Nitro 5" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-red-500 text-white text-xs font-bold rounded-lg">Gaming</div>
+                        <div class="absolute top-3 right-3 px-2.5 py-1 bg-yellow-500 text-dark-900 text-xs font-bold rounded-lg">Refurbished</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">Acer Nitro 5</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>Intel i7 10th Gen</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>16GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>15.6" 144Hz</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20Acer%20Nitro%205" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="student budget">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-hp-245/400/300.jpg" alt="HP 245 G8" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-green-500 text-white text-xs font-bold rounded-lg">Budget</div>
+                        <div class="absolute top-3 right-3 px-2.5 py-1 bg-yellow-500 text-dark-900 text-xs font-bold rounded-lg">Used</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">HP 245 G8</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>AMD Ryzen 5</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>256GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>14" HD Display</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20HP%20245%20G8" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="office student">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-lenovo-idea/400/300.jpg" alt="Lenovo IdeaPad 3" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-brand-600 text-white text-xs font-bold rounded-lg">New</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">Lenovo IdeaPad 3</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>Intel i5 12th Gen</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>15.6" FHD Display</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20Lenovo%20IdeaPad%203" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl overflow-hidden" data-category="gaming budget">
+                    <div class="relative overflow-hidden bg-dark-700/50 aspect-[4/3]">
+                        <img src="https://picsum.photos/seed/laptop-hp-pavilion/400/300.jpg" alt="HP Pavilion Gaming" class="product-image w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute top-3 left-3 px-2.5 py-1 bg-red-500 text-white text-xs font-bold rounded-lg">Gaming</div>
+                        <div class="absolute top-3 right-3 px-2.5 py-1 bg-yellow-500 text-dark-900 text-xs font-bold rounded-lg">Refurbished</div>
+                    </div>
+                    <div class="p-5">
+                        <h3 class="font-bold text-white">HP Pavilion Gaming</h3>
+                        <div class="mt-3 space-y-1.5">
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:chip"></span>AMD Ryzen 5</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:memory"></span>8GB DDR4</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:harddisk"></span>512GB SSD</div>
+                            <div class="flex items-center gap-2 text-xs text-dark-400"><span class="iconify text-brand-400" data-icon="mdi:monitor"></span>15.6" 144Hz</div>
+                        </div>
+                        <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20am%20interested%20in%20HP%20Pavilion%20Gaming" class="mt-4 flex items-center justify-center gap-2 w-full py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                            <span class="iconify" data-icon="mdi:whatsapp"></span> Ask Price
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA -->
+            <div class="text-center mt-10 animate-on-scroll">
+                <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20want%20to%20see%20more%20laptop%20options" class="inline-flex items-center gap-2 px-7 py-3.5 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-xl border border-white/10 hover:border-white/20 transition-all hover:-translate-y-0.5">
+                    <span class="iconify text-brand-400" data-icon="mdi:whatsapp"></span>
+                    Ask for More Options on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== WHY CHOOSE US ========== -->
+    <section id="whyus" class="relative py-20 sm:py-28 bg-dark-950 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none hero-bg-pattern opacity-30"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:shield-star"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Why Choose Us</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Why <span class="gradient-text">Laptop Xpert</span>?
+                </h2>
+                <p class="mt-4 text-dark-400 text-base">We don't just fix laptops — we build lasting relationships with our customers.</p>
+            </div>
+
+            <!-- Trust Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.1s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:heart-outline"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Customer Friendly Service</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">We listen, explain, and ensure you understand every step before we begin.</p>
+                </div>
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.15s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:cash-multiple"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Reasonable Pricing</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">Fair and transparent pricing with no hidden charges. Value for every rupee.</p>
+                </div>
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.2s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:star-check"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Quality Products</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">Genuine parts and certified products only. No compromise on quality ever.</p>
+                </div>
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.25s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:handshake"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">After Sales Support</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">Our relationship doesn't end at sale. We're here for support whenever you need.</p>
+                </div>
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.3s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:magnify-scan"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Professional Diagnosis</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">Accurate problem identification with proper tools and experienced technicians.</p>
+                </div>
+                <div class="trust-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.35s">
+                    <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center mb-4">
+                        <span class="iconify text-brand-400 text-2xl" data-icon="mdi:store-check"></span>
+                    </div>
+                    <h3 class="font-bold text-white text-lg">Trusted Local Store</h3>
+                    <p class="mt-2 text-dark-400 text-sm leading-relaxed">A well-known name in Satna with 5.0 Google rating and 500+ happy customers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== REVIEWS SECTION ========== -->
+    <section id="reviews" class="relative py-20 sm:py-28 bg-dark-900 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-20 right-20 w-72 h-72 bg-brand-500/5 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:google"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Google Reviews</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    What Our <span class="gradient-text">Customers Say</span>
+                </h2>
+                <div class="flex items-center justify-center gap-2 mt-4">
+                    <div class="flex gap-0.5">
+                        <span class="iconify text-yellow-400 text-xl" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400 text-xl" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400 text-xl" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400 text-xl" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400 text-xl" data-icon="mdi:star"></span>
+                    </div>
+                    <span class="text-white font-bold">5.0</span>
+                    <span class="text-dark-400 text-sm">from 38+ reviews</span>
+                </div>
+            </div>
+
+            <!-- Review Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Review 1 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.1s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"Best computer & laptop service provider in Satna. Very professional work and genuine parts. Highly recommended!"</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center text-white font-bold text-sm">R</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Rajesh Kumar</p>
+                            <p class="text-dark-500 text-xs">2 weeks ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.2s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"Good service and best prices in the city. Got my laptop screen replaced at a very reasonable cost. Thank you Laptop Xpert!"</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-green-500 to-green-700 flex items-center justify-center text-white font-bold text-sm">P</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Priya Sharma</p>
+                            <p class="text-dark-500 text-xs">1 month ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.3s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"Good behaviour and excellent after sales service. They explained everything clearly before repairing. Will visit again!"</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-purple-500 to-purple-700 flex items-center justify-center text-white font-bold text-sm">A</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Amit Mishra</p>
+                            <p class="text-dark-500 text-xs">3 weeks ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.15s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"Bought a used laptop from here. It was in excellent condition and the price was very fair. Trustworthy shop in Satna."</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center text-white font-bold text-sm">S</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Sneha Tiwari</p>
+                            <p class="text-dark-500 text-xs">1 month ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.25s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"My laptop was heating a lot. They cleaned it, applied thermal paste, and now it works like new. Fast and affordable service!"</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-teal-500 to-teal-700 flex items-center justify-center text-white font-bold text-sm">V</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Vikram Singh</p>
+                            <p class="text-dark-500 text-xs">2 months ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="review-card animate-on-scroll bg-dark-800/50 border border-white/5 rounded-2xl p-6" style="transition-delay: 0.35s">
+                    <div class="flex gap-0.5 mb-4">
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                        <span class="iconify text-yellow-400" data-icon="mdi:star"></span>
+                    </div>
+                    <p class="text-dark-200 text-sm leading-relaxed italic">"I needed a laptop for my college. They suggested the perfect one within my budget. Great guidance and honest people."</p>
+                    <div class="flex items-center gap-3 mt-5 pt-5 border-t border-white/5">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-pink-500 to-pink-700 flex items-center justify-center text-white font-bold text-sm">N</div>
+                        <div>
+                            <p class="text-white font-semibold text-sm">Neha Agrawal</p>
+                            <p class="text-dark-500 text-xs">3 weeks ago</p>
+                        </div>
+                        <span class="iconify text-dark-600 text-lg ml-auto" data-icon="mdi:google"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== REPAIR PROCESS ========== -->
+    <section id="process" class="relative py-20 sm:py-28 bg-dark-950 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none hero-bg-pattern opacity-30"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:list-status"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">How It Works</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Our Repair <span class="gradient-text">Process</span>
+                </h2>
+                <p class="mt-4 text-dark-400 text-base">Simple, transparent, and efficient — here's how we get your laptop back to perfect health.</p>
+            </div>
+
+            <!-- Steps -->
+            <div class="relative max-w-3xl mx-auto">
+                <!-- Vertical Line -->
+                <div class="absolute left-6 sm:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-brand-500 via-brand-400 to-brand-600 sm:-translate-x-0.5 hidden sm:block"></div>
+
+                <!-- Step 1 -->
+                <div class="animate-on-scroll relative flex flex-col sm:flex-row items-start gap-6 mb-12">
+                    <div class="sm:w-1/2 sm:text-right sm:pr-10">
+                        <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-5 inline-block text-left">
+                            <h3 class="font-bold text-white text-lg">Bring Your Laptop</h3>
+                            <p class="text-dark-400 text-sm mt-1">Visit our store or contact us on WhatsApp to describe the issue.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-3.5 sm:left-1/2 sm:-translate-x-1/2 w-5 h-5 rounded-full bg-brand-500 border-4 border-dark-950 z-10 shadow-lg shadow-brand-500/50 flex-shrink-0 top-5 sm:top-6"></div>
+                    <div class="sm:w-1/2 sm:pl-10 pl-10">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center">
+                            <span class="iconify text-brand-400 text-2xl" data-icon="mdi:laptop"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="animate-on-scroll relative flex flex-col sm:flex-row items-start gap-6 mb-12">
+                    <div class="sm:w-1/2 sm:text-right sm:pr-10 sm:order-1 order-2 pl-10 sm:pl-0">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center sm:ml-auto">
+                            <span class="iconify text-brand-400 text-2xl" data-icon="mdi:magnify-scan"></span>
+                        </div>
+                    </div>
+                    <div class="absolute left-3.5 sm:left-1/2 sm:-translate-x-1/2 w-5 h-5 rounded-full bg-brand-400 border-4 border-dark-950 z-10 shadow-lg shadow-brand-400/50 flex-shrink-0 top-5 sm:top-6"></div>
+                    <div class="sm:w-1/2 sm:pl-10 sm:order-2 order-1 pl-10">
+                        <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-5 inline-block text-left">
+                            <h3 class="font-bold text-white text-lg">Expert Diagnosis</h3>
+                            <p class="text-dark-400 text-sm mt-1">Our technicians identify the exact problem using professional tools.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="animate-on-scroll relative flex flex-col sm:flex-row items-start gap-6 mb-12">
+                    <div class="sm:w-1/2 sm:text-right sm:pr-10">
+                        <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-5 inline-block text-left">
+                            <h3 class="font-bold text-white text-lg">Transparent Pricing</h3>
+                            <p class="text-dark-400 text-sm mt-1">We share the exact cost before starting — no surprises, no hidden charges.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-3.5 sm:left-1/2 sm:-translate-x-1/2 w-5 h-5 rounded-full bg-brand-400 border-4 border-dark-950 z-10 shadow-lg shadow-brand-400/50 flex-shrink-0 top-5 sm:top-6"></div>
+                    <div class="sm:w-1/2 sm:pl-10 pl-10">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center">
+                            <span class="iconify text-brand-400 text-2xl" data-icon="mdi:receipt-text"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="animate-on-scroll relative flex flex-col sm:flex-row items-start gap-6 mb-12">
+                    <div class="sm:w-1/2 sm:text-right sm:pr-10 sm:order-1 order-2 pl-10 sm:pl-0">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 flex items-center justify-center sm:ml-auto">
+                            <span class="iconify text-brand-400 text-2xl" data-icon="mdi:wrench-check"></span>
+                        </div>
+                    </div>
+                    <div class="absolute left-3.5 sm:left-1/2 sm:-translate-x-1/2 w-5 h-5 rounded-full bg-brand-300 border-4 border-dark-950 z-10 shadow-lg shadow-brand-300/50 flex-shrink-0 top-5 sm:top-6"></div>
+                    <div class="sm:w-1/2 sm:pl-10 sm:order-2 order-1 pl-10">
+                        <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-5 inline-block text-left">
+                            <h3 class="font-bold text-white text-lg">Repair & Testing</h3>
+                            <p class="text-dark-400 text-sm mt-1">We fix the issue with genuine parts and run thorough quality tests.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="animate-on-scroll relative flex flex-col sm:flex-row items-start gap-6">
+                    <div class="sm:w-1/2 sm:text-right sm:pr-10">
+                        <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-5 inline-block text-left">
+                            <h3 class="font-bold text-white text-lg">Happy Delivery</h3>
+                            <p class="text-dark-400 text-sm mt-1">Collect your laptop in perfect condition with a service warranty.</p>
+                        </div>
+                    </div>
+                    <div class="absolute left-3.5 sm:left-1/2 sm:-translate-x-1/2 w-5 h-5 rounded-full bg-green-400 border-4 border-dark-950 z-10 shadow-lg shadow-green-400/50 flex-shrink-0 top-5 sm:top-6"></div>
+                    <div class="sm:w-1/2 sm:pl-10 pl-10">
+                        <div class="w-12 h-12 rounded-xl bg-green-500/10 flex items-center justify-center">
+                            <span class="iconify text-green-400 text-2xl" data-icon="mdi:check-decagram"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOCATION SECTION ========== -->
+    <section id="location" class="relative py-20 sm:py-28 bg-dark-900 overflow-hidden">
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:map-marker"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Find Us</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Visit Our <span class="gradient-text">Store</span>
+                </h2>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8">
+                <!-- Map -->
+                <div class="animate-on-scroll from-left rounded-2xl overflow-hidden border border-white/10 h-[350px] sm:h-[450px]">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.0!2d80.83!3d24.57!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjTCsDM0JzEyLjAiTiA4MMKwNDknNDguMCJF!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0; filter: invert(90%) hue-rotate(180deg) brightness(0.9) contrast(0.9);" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Laptop Xpert Location">
+                    </iframe>
+                </div>
+
+                <!-- Info -->
+                <div class="animate-on-scroll from-right flex flex-col justify-center">
+                    <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-6 sm:p-8">
+                        <h3 class="text-xl font-bold text-white mb-6">Store Details</h3>
+                        
+                        <div class="space-y-5">
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="iconify text-brand-400 text-xl" data-icon="mdi:map-marker"></span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white text-sm">Address</p>
+                                    <p class="text-dark-400 text-sm mt-0.5">Laptop Xpert<br>In front of Bandhan Bank,<br>Krishna Nagar, Satna,<br>Madhya Pradesh 485001</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="iconify text-brand-400 text-xl" data-icon="mdi:clock-outline"></span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white text-sm">Store Timing</p>
+                                    <p class="text-dark-400 text-sm mt-0.5">Monday – Saturday<br>10:00 AM – 8:00 PM<br><span class="text-dark-500">Sunday: Closed</span></p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="w-10 h-10 rounded-xl bg-brand-500/10 flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <span class="iconify text-brand-400 text-xl" data-icon="mdi:phone"></span>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-white text-sm">Phone</p>
+                                    <a href="tel:+919XXXXXXXXX" class="text-brand-400 text-sm hover:text-brand-300 transition-colors mt-0.5 block">+91 9XXX XXX XXX</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col sm:flex-row gap-3 mt-8">
+                            <a href="https://www.google.com/maps/dir//Laptop+Xpert+Krishna+Nagar+Satna+MP" target="_blank" class="flex-1 flex items-center justify-center gap-2 px-5 py-3 bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold rounded-xl transition-all">
+                                <span class="iconify" data-icon="mdi:directions"></span>
+                                Get Directions
+                            </a>
+                            <a href="https://wa.me/919XXXXXXXXX?text=Hi%2C%20I%20want%20to%20visit%20your%20store" class="flex-1 flex items-center justify-center gap-2 px-5 py-3 bg-green-600 hover:bg-green-500 text-white text-sm font-semibold rounded-xl transition-all">
+                                <span class="iconify" data-icon="mdi:whatsapp"></span>
+                                WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT SECTION ========== -->
+    <section id="contact" class="relative py-20 sm:py-28 bg-dark-950 overflow-hidden">
+        <div class="absolute inset-0 pointer-events-none hero-bg-pattern opacity-30"></div>
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-brand-500/5 rounded-full blur-3xl"></div>
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6">
+            <!-- Header -->
+            <div class="text-center max-w-2xl mx-auto mb-14 animate-on-scroll">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-brand-500/10 border border-brand-500/20 mb-6">
+                    <span class="iconify text-brand-400 text-sm" data-icon="mdi:message-text"></span>
+                    <span class="text-xs font-semibold text-brand-300 tracking-wider uppercase">Get in Touch</span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white">
+                    Send Us a <span class="gradient-text">Message</span>
+                </h2>
+                <p class="mt-4 text-dark-400 text-base">Describe your laptop issue and we'll get back to you quickly.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-5 gap-8 max-w-5xl mx-auto">
+                <!-- Form -->
+                <div class="lg:col-span-3 animate-on-scroll from-left">
+                    <form id="contactForm" class="bg-dark-800/50 border border-white/5 rounded-2xl p-6 sm:p-8 space-y-5">
+                        <div class="grid sm:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-dark-300 mb-2">Your Name *</label>
+                                <input type="text" id="formName" required placeholder="Enter your name" class="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white text-sm placeholder-dark-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-dark-300 mb-2">Phone Number *</label>
+                                <input type="tel" id="formPhone" required placeholder="Your phone number" class="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white text-sm placeholder-dark-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-dark-300 mb-2">Laptop Issue *</label>
+                            <select id="formIssue" required class="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all appearance-none cursor-pointer">
+                                <option value="" class="bg-dark-900">Select issue type</option>
+                                <option value="Display Issue" class="bg-dark-900">Display / Screen Issue</option>
+                                <option value="Keyboard Issue" class="bg-dark-900">Keyboard Problem</option>
+                                <option value="Charging Issue" class="bg-dark-900">Charging / Battery Issue</option>
+                                <option value="Heating Issue" class="bg-dark-900">Overheating Problem</option>
+                                <option value="Slow Performance" class="bg-dark-900">Slow Performance</option>
+                                <option value="Software Issue" class="bg-dark-900">Software / Windows Issue</option>
+                                <option value="Want to Buy" class="bg-dark-900">Want to Buy Laptop</option>
+                                <option value="Accessories" class="bg-dark-900">Need Accessories</option>
+                                <option value="Other" class="bg-dark-900">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-dark-300 mb-2">Describe Your Issue</label>
+                            <textarea id="formMessage" rows="4" placeholder="Tell us more about the problem..." class="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white text-sm placeholder-dark-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500/50 transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-green-600 hover:bg-green-500 text-white font-semibold rounded-xl transition-all shadow-lg shadow-green-600/25 hover:shadow-green-500/40">
+                            <span class="iconify text-lg" data-icon="mdi:whatsapp"></span>
+                            Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Quick Contact -->
+                <div class="lg:col-span-2 animate-on-scroll from-right flex flex-col gap-5">
+                    <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-6 flex-1">
+                        <h3 class="font-bold text-white text-lg mb-5">Quick Contact</h3>
+                        <div class="space-y-4">
+                            <a href="tel:+919XXXXXXXXX" class="flex items-center gap-4 p-4 rounded-xl bg-dark-900/50 border border-white/5 hover:border-brand-500/30 transition-all group">
+                                <div class="w-11 h-11 rounded-xl bg-brand-500/10 flex items-center justify-center group-hover:bg-brand-500/20 transition-colors">
+                                    <span class="iconify text-brand-400 text-xl" data-icon="mdi:phone"></span>
+                                </div>
+                                <div>
+                                    <p class="text-dark-400 text-xs">Call Us</p>
+                                    <p class="text-white font-semibold text-sm">+91 9XXX XXX XXX</p>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/919XXXXXXXXX" class="flex items-center gap-4 p-4 rounded-xl bg-dark-900/50 border border-white/5 hover:border-green-500/30 transition-all group">
+                                <div class="w-11 h-11 rounded-xl bg-green-500/10 flex items-center justify-center group-hover:bg-green-500/20 transition-colors">
+                                    <span class="iconify text-green-400 text-xl" data-icon="mdi:whatsapp"></span>
+                                </div>
+                                <div>
+                                    <p class="text-dark-400 text-xs">WhatsApp</p>
+                                    <p class="text-white font-semibold text-sm">Chat with us</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="bg-gradient-to-br from-brand-600/20 to-brand-800/20 border border-brand-500/20 rounded-2xl p-6">
+                        <div class="flex items-center gap-3 mb-3">
+                            <span class="iconify text-brand-400 text-2xl" data-icon="mdi:lightning-bolt"></span>
+                            <h3 class="font-bold text-white">Quick Response</h3>
+                        </div>
+                        <p class="text-dark-300 text-sm leading-relaxed">We typically respond within 10-15 minutes during business hours. For urgent issues, call us directly.</p>
+                    </div>
+
+                    <div class="bg-dark-800/50 border border-white/5 rounded-2xl p-6">
+                        <h3 class="font-bold text-white text-sm mb-3">Business Hours</h3>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between"><span class="text-dark-400">Mon – Sat</span><span class="text-green-400 font-medium">10AM – 8PM</span></div>
+                            <div class="flex justify-between"><span class="text-dark-400">Sunday</span><span class="text-red-400 font-medium">Closed</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="relative bg-dark-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+                <!-- Brand -->
+                <div class="sm:col-span-2 lg:col-span-1">
+                    <a href="#" class="flex items-center gap-2 mb-5">
+                        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-lg shadow-brand-500/30">
+                            <span class="iconify text-white text-lg" data-icon="mdi:laptop"></span>
+                        </div>
+                        <span class="text-lg font-bold text-white">Laptop <span class="gradient-text">Xpert</span></span>
+                    </a>
+                    <p class="text-dark-400 text-sm leading-relaxed mb-5">Satna's most trusted laptop sales & repair center. Quality service, genuine parts, and happy customers since day one.</p>
+                    <div class="flex items-center gap-3">
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-brand-500/20 hover:border-brand-500/30 transition-all" aria-label="Facebook">
+                            <span class="iconify text-dark-400 hover:text-brand-400 text-lg" data-icon="mdi:facebook"></span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-pink-500/20 hover:border-pink-500/30 transition-all" aria-label="Instagram">
+                            <span class="iconify text-dark-400 hover:text-pink-400 text-lg" data-icon="mdi:instagram"></span>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-red-500/20 hover:border-red-500/30 transition-all" aria-label="YouTube">
+                            <span class="iconify text-dark-400 hover:text-red-400 text-lg" data-icon="mdi:youtube"></span>
+                        </a>
+                        <a href="https://wa.me/919XXXXXXXXX" class="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center hover:bg-green-500/20 hover:border-green-500/30 transition-all" aria-label="WhatsApp">
+                            <span class="iconify text-dark-400 hover:text-green-400 text-lg" data-icon="mdi:whatsapp"></span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#about" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Services</a></li>
+                        <li><a href="#laptops" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Laptops</a></li>
+                        <li><a href="#reviews" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Reviews</a></li>
+                        <li><a href="#contact" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Laptop Repair</a></li>
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Laptop Sales</a></li>
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Software Services</a></li>
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Accessories</a></li>
+                        <li><a href="#services" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">Data Recovery</a></li>
+                    </ul>
+                </div>
+
+                <!-- Location -->
+                <div>
+                    <h4 class="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Location</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-2">
+                            <span class="iconify text-brand-400 mt-0.5 flex-shrink-0" data-icon="mdi:map-marker"></span>
+                            <p class="text-dark-400 text-sm">In front of Bandhan Bank, Krishna Nagar, Satna, M.P. 485001</p>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="iconify text-brand-400 flex-shrink-0" data-icon="mdi:phone"></span>
+                            <a href="tel:+919XXXXXXXXX" class="text-dark-400 text-sm hover:text-brand-400 transition-colors">+91 9XXX XXX XXX</a>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="iconify text-brand-400 flex-shrink-0" data-icon="mdi:clock"></span>
+                            <span class="text-dark-400 text-sm">Mon-Sat: 10AM - 8PM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="border-t border-white/5">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
+                <p class="text-dark-500 text-xs">© 2025 Laptop Xpert, Satna. All rights reserved.</p>
+                <p class="text-dark-600 text-xs">Designed with <span class="text-red-400">❤</span> for Satna's tech needs</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== FLOATING WHATSAPP BUTTON ========== -->
+    <a href="https://wa.me/919XXXXXXXXX?text=Hi%20Laptop%20Xpert%2C%20I%20need%20help%20with%20my%20laptop" target="_blank" class="whatsapp-float fixed bottom-6 right-4 sm:bottom-8 sm:right-8 z-50 w-14 h-14 sm:w-16 sm:h-16 bg-green-500 hover:bg-green-400 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 transition-all hover:scale-110" aria-label="Chat on WhatsApp">
+        <span class="iconify text-white text-3xl sm:text-4xl" data-icon="mdi:whatsapp"></span>
+    </a>
+
+    <!-- ========== MOBILE STICKY CALL BAR ========== -->
+    <div id="mobileCallBar" class="mobile-call-bar fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-dark-900/95 backdrop-blur-xl border-t border-white/10 px-4 py-3">
+        <div class="flex gap-3">
+            <a href="tel:+919XXXXXXXXX" class="flex-1 flex items-center justify-center gap-2 py-3 bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm rounded-xl transition-all">
+                <span class="iconify text-lg" data-icon="mdi:phone"></span>
+                Call Now
+            </a>
+            <a href="https://wa.me/919XXXXXXXXX?text=Hi%20Laptop%20Xpert" class="flex-1 flex items-center justify-center gap-2 py-3 bg-green-600 hover:bg-green-500 text-white font-semibold text-sm rounded-xl transition-all">
+                <span class="iconify text-lg" data-icon="mdi:whatsapp"></span>
+                WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    
+<script src="js/main.js"></script>
+</body>
+</html>
